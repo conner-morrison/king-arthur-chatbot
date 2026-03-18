@@ -8,3 +8,4 @@ openai
 python-dotenv
 faiss-cpu
 numpy
+fpdf2

@@ -193,6 +193,26 @@ def stream_agent_thread(
         stream_state["processing"] = False
 
 
+def conversation_to_pdf_bytes(messages: list[dict]) -> bytes:
+    """Build a PDF from conversation messages; return PDF bytes."""
+    try:
+        from fpdf import FPDF
+    except ImportError:
+        return b""
+    pdf = FPDF()
+    pdf.add_page()
+    pdf.set_font("Helvetica", size=11)
+    for msg in messages:
+        role = "You" if msg.get("role") == "user" else "Assistant"
+        content = (msg.get("content") or "").strip()
+        pdf.set_font("Helvetica", "B", size=11)
+        pdf.multi_cell(0, 6, f"{role}:", new_x="LMARGIN", new_y="NEXT")
+        pdf.set_font("Helvetica", size=10)
+        pdf.multi_cell(0, 5, content[:8000], new_x="LMARGIN", new_y="NEXT")
+        pdf.ln(2)
+    return bytes(pdf.output())
+
+
 def load_example_qa(path: str) -> list[tuple[str, str]]:
     """Load Question/Answer pairs from tested_answer.txt."""
     if not os.path.isfile(path):
@@ -322,7 +342,7 @@ def main():
                 st.warning("No data in tested_answer.txt. Run main.py first.")
 
         st.divider()
-        # Download conversation
+        # Download conversation (TXT and PDF)
         if st.session_state.messages:
             lines = []
             for msg in st.session_state.messages:
@@ -331,13 +351,27 @@ def main():
                 lines.append("")
             content = "\n".join(lines)
             timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
-            st.download_button(
-                "💾 Save conversation to file",
-                data=content,
-                file_name=f"conversation_{timestamp}.txt",
-                mime="text/plain",
-                key="download_conversation",
-            )
+            col_txt, col_pdf = st.columns(2)
+            with col_txt:
+                st.download_button(
+                    "💾 Download (TXT)",
+                    data=content,
+                    file_name=f"conversation_{timestamp}.txt",
+                    mime="text/plain",
+                    key="download_conversation_txt",
+                )
+            with col_pdf:
+                pdf_bytes = conversation_to_pdf_bytes(st.session_state.messages)
+                if pdf_bytes:
+                    st.download_button(
+                        "📄 Download (PDF)",
+                        data=pdf_bytes,
+                        file_name=f"conversation_{timestamp}.pdf",
+                        mime="application/pdf",
+                        key="download_conversation_pdf",
+                    )
+                else:
+                    st.caption("PDF: install fpdf2")
 
     # Main chat area
     st.title("Shopping Assistant")
