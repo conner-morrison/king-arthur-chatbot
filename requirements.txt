@@ -1,0 +1,10 @@
+# Run Streamlit app: pip install -r requirements.txt && streamlit run app.py
+# On Linux you may need: sudo apt install graphviz
+streamlit>=1.28.0
+graphviz
+langgraph
+pymongo
+openai
+python-dotenv
+faiss-cpu
+numpy

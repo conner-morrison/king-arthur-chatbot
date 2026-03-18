@@ -1,0 +1,27 @@
+Mongo-Based Questions
+1. What is the price of Buttermilk Pancake Mix?
+2. Which product has the highest rating?
+3. Show me all mixes under $10
+4. What is the most expensive product?
+5. Which products contain dairy?
+
+Vector-Based Questions
+6. I want something easy to bake for beginners
+7. Suggest something sweet and soft
+8. Recommend a good dessert for guests
+9. I need a quick breakfast idea
+10. Show me something kids would enjoy
+
+Hybrid Questions
+11. Give me a cheap chocolate mix
+12. Find a beginner-friendly cake mix
+13. Show me a sweet product under $15
+14. Recommend a popular breakfast mix
+15. I want something easy and affordable
+
+Edge Case Questions
+16. Do you sell smartphones?
+17. Show me drinks
+18. I want spicy food
+19. Do you have cars for sale?
+20. What is the meaning of life?

@@ -1,0 +1,107 @@
+You: Give me a list of products that cost under $8.
+
+Assistant: **Products found:**
+- **Keto Wheat Pizza Crust Mix** — $6.95
+- **All-Purpose Baking Mix** — $6.95
+- **Gluten-Free Protein Pancake Mix** — $6.95
+- **Buttermilk Pancake Mix** — $6.95
+- **Keto Wheat Pancake Mix** — $6.95
+- **Gluten-Free Pancake Mix** — $6.95
+- **Diner-Style Pancake & Waffle Mix** — $6.95
+- **Gluten-Free All-Purpose Biscuit & Baking Mix** — $6.95
+- **Scottish Toasting Bread Mix** — $7.95
+- **Multigrain Bread Mix** — $7.95
+- **Perfectly Tender Flatbread Mix Kit** — $7.95
+- **Popover Mix** — $7.95
+- **Pull-Apart Garlic Bread Mix Kit** — $7.95
+- **Gluten-Free Pie Crust Mix** — $7.95
+- **Soft & Chewy Pretzel Bites Mix Kit** — $7.95
+- **Soft White Dinner Roll Mix** — $7.95
+- **Pizza Crust Mix** — $7.95
+- **Vermont Cheddar Bread Mix** — $7.95
+- **English Muffin Mix** — $7.95
+- **Irish Soda Bread Mix** — $7.95
+- **Golden Brioche Bread Mix** — $7.95
+- **Gluten-Free Pumpkin Bread and Muffin Mix** — $7.95
+- **Gluten-Free Cornbread and Muffin Mix** — $7.95
+- **Gluten-Free Bread and Pizza Mix** — $7.95
+- **Gluten-Free Banana Bread and Muffin Mix** — $7.95
+- **Double Pie Crust Mix** — $7.95
+- **Dark Pumpernickel Yeast Bread Mix** — $7.95
+- **Crisp & Airy Focaccia Mix Kit** — $7.95
+- **Belgian Waffle Mix** — $7.95
+- **Banana Bread Mix** — $7.95
+---
+Here is a list of products that cost under $8:
+
+1. **Keto Wheat Pizza Crust Mix**
+   - Price: $6.95
+   - [Product Link](https://shop.kingarthurbaking.com/items/keto-wheat-pizza-crust-mix)
+   - Description: A quick and simple mix that creates keto-friendly pizza crusts with only 1g of net carbs per serving.
+
+   ![Keto Wheat Pizza Crust Mix](https://cdn11.bigcommerce.com/s-ihwnd7z21q/products/999/images/3692/212067_front__79428.1724079453.386.513.jpg?c=1)
+
+2. **All-Purpose Baking Mix**
+   - Price: $6.95
+   - [Product Link](https://shop.kingarthurbaking.com/items/all-purpose-baking-mix)
+   - Description: A versatile mix for pancakes, waffles, and more, made with simple ingredients for easy baking.
+
+   ![All-Purpose Baking Mix](https://cdn11.bigcommerce.com/s-ihwnd7z21q/products/1655/images/8607/213797_front__82285.1735846612.386.513.jpg?c=1)
+
+3. **Gluten-Free Protein Pancake Mix**
+   - Price: $6.95
+   - [Product Link](https://shop.kingarthurbaking.com/items/gluten-free-protein-pancake-mix)
+   - Description: Delicious gluten-free pancakes that are soft and fluffy, containing 11 grams of plant-based protein per serving.
+
+   ![Gluten-Free Protein Pancake Mix](https://cdn11.bigcommerce.com/s-ihwnd7z21q/products/394/images/6617/gluten-free-protein-pancake-mix__32944_4322__81060.1724079433.386.513.png?c=1)
+
+4. **Buttermilk Pancake Mix**
+   - Price: $6.95
+   - [Product Link](https://shop.kingarthurbaking.com/items/buttermilk-pancake-mix)
+   - Description: Easy to make, this mix creates tender and fluffy buttermilk pancakes.
+
+   ![Buttermilk Pancake Mix](https://cdn11.bigcommerce.com/s-ihwnd7z21q/products/798/images/2355/buttermilk-pancake-mix-16-oz-1__23172.1724079445.386.513.jpg?c=1)
+
+5. **Keto Wheat Pancake Mix**
+   - Price: $6.95
+   - [Product Link](https://shop.kingarthurbaking.com/items/Keto-Wheat-Pancake-Mix)
+   - Description: A simple mix that creates keto-friendly pancakes with only 2g of net carbs per serving.
+
+   ![Keto Wheat Pancake Mix](https://cdn11.bigcommerce.com/s-ihwnd7z21q/products/1053/images/4024/212259_front__65354.1724079465.386.513.jpg?c=1)
+
+6. **Gluten-Free Pancake Mix**
+   - Price: $6.95
+   - [Product Link](https://shop.kingarthurbaking.com/items/gluten-free-pancake-mix)
+   - Description: A gluten-free mix that's easy to prepare for delicious pancakes and waffles.
+
+   ![Gluten-Free Pancake Mix](https://cdn11.bigcommerce.com/s-ihwnd7z21q/products/801/images/8732/gluten-free-pancake-mix__26271__57103.1740154891.386.513.jpg?c=1)
+
+7. **Diner-Style Pancake & Waffle Mix**
+   - Price: $6.95
+   - [Product Link](https://shop.kingarthurbaking.com/items/diner-style-pancake-waffle-mix)
+   - Description: A mix that makes fluffy pancakes and crisp waffles reminiscent of those served in diners.
+
+   ![Diner-Style Pancake & Waffle Mix](https://cdn11.bigcommerce.com/s-ihwnd7z21q/products/1204/images/4493/100283__04163.1724079466.386.513.jpg?c=1)
+
+8. **Gluten-Free All-Purpose Biscuit & Baking Mix**
+   - Price: $6.95
+   - [Product Link](https://shop.kingarthurbaking.com/items/gluten-free-all-purpose-biscuit-baking-mix)
+   - Description: A versatile gluten-free mix for making pancakes, biscuits, and more.
+
+   ![Gluten-Free All-Purpose Biscuit & Baking Mix](https://cdn11.bigcommerce.com/s-ihwnd7z21q/products/1451/images/5739/213243_front__73891.1724079463.386.513.jpg?c=1)
+
+9. **Soft White Dinner Roll Mix**
+   - Price: $7.95
+   - [Product Link](https://shop.kingarthurbaking.com/items/soft-white-dinner-roll-mix)
+   - Description: Create soft, delicate dinner rolls that are perfect for any meal.
+
+   ![Soft White Dinner Roll Mix](https://cdn11.bigcommerce.com/s-ihwnd7z21q/products/580/images/7334/100299__38531_3159__83315.1724079444.386.513.jpg?c=1)
+
+10. **Classic Pizza Crust Mix**
+    - Price: $7.95
+    - [Product Link](https://shop.kingarthurbaking.com/items/pizza-crust-mix)
+    - Description: A quick and easy mix for delicious homemade pizza crust.
+
+    ![Classic Pizza Crust Mix](https://cdn11.bigcommerce.com/s-ihwnd7z21q/products/853/images/3163/100197__73979.1724079448.386.513.jpg?c=1)
+
+These products are all available for purchase and are great options for various baking needs!
